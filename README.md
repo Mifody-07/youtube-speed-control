@@ -5,7 +5,7 @@
 
 ## Установка
 1. [Установить Tampermonkey](https://www.tampermonkey.net/)
-2. [Установите «YouTube: скорость через Ctrl + колесо»](https://raw.githubusercontent.com/Mifody-07/youtube-speed-control/main/youtube_speed_control.user.js)
+2. [Установите «YouTube: скорость через Ctrl + колесо»](https://raw.githubusercontent.com/Mifody-07/youtube-speed-control/main/youtube-speed-control.user.js)
 
 ## Управление
 - **Ctrl + колесо вверх** - ускорить на 0,1×.
